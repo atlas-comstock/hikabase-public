@@ -2,7 +2,9 @@
 
 Hikabase 是一个本地优先的阅读与知识工作区。把文章、书籍和对话带进收件箱，把值得留下的内容整理成卡片，再用白板连接想法。日常笔记保存在本机，AI 与云备份可按需连接。
 
-在 [GitHub Releases](https://github.com/atlas-comstock/hikabase-public/releases) 查看已发布的安装包和更新说明。各版本支持的系统与架构以对应 Release 的附件为准。
+**[下载安装包](https://github.com/atlas-comstock/hikabase-public/releases)　·　[更新日志](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)**
+
+更新日志按版本列出新功能、使用方法和修复。各版本支持的系统与架构以对应 Release 的附件为准。
 
 ## 从这里开始
 
