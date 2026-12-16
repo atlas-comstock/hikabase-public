@@ -4,6 +4,25 @@
 
 <!-- hikabase:updates -->
 
+## [v0.1.0-beta.31](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.31) · 2026-12-16
+
+- 在白板右侧阅读 PDF 或卡片时，新高亮会直接放到当前白板。撤销一次即可同时移除高亮和对应的白板卡片。
+- 可以在卡片库和卡片编辑器中修改 PDF 摘录，保留原文定位。已高亮的段落不再显示重复的「创建卡片」按钮。
+- 跨页高亮保存为一条摘录，可调整选区范围。修复同一条高亮重叠处颜色变深的问题。
+- 白板右上角的 AI 和参考卡片可以直接切换。右侧卡片随内容调整高度，修复折叠时边框断开的问题。
+- 工作区切换入口更醒目，和云备份状态分开显示。调整了 AI 助手的留白，并更新预测示例。
+
+<details>
+<summary>English</summary>
+
+- Highlight a PDF or card in the whiteboard side panel to place the passage on the current board. Undo once to remove both the highlight and its board entry.
+- Edit PDF excerpts in the card library or inside a card without losing the original location. Existing highlights no longer offer a redundant Create card action.
+- Cross-page highlights stay together as one excerpt. Adjust the range without darkening overlapping parts of the same highlight.
+- Switch directly between AI and reference cards. Side panel cards fit their content and keep a continuous border when collapsed.
+- The workspace switcher is easier to find and separate from backup status. Updated the AI assistant spacing and the prediction example.
+
+</details>
+
 ## [v0.1.0-beta.30](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.30) · 2026-12-16
 
 - 在左上角的工作区菜单中，新建、切换、重命名或排列工作区。误删后可从「已删除」恢复。
