@@ -4,6 +4,29 @@
 
 <!-- hikabase:updates -->
 
+## [v0.1.0-beta.30](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.30) · 2026-12-16
+
+- 在左上角的工作区菜单中，新建、切换、重命名或排列工作区。误删后可从「已删除」恢复。
+- 每个工作区都有独立的卡片、白板、标签、日记、待办、搜索和 AI 对话。新增工作区只保存在本机，云备份目前仅适用于原工作区。
+- 桌面端切换工作区时保留当前窗口，切回时可继续上次浏览的页面。大工作区打开更快，重复附件只占一份磁盘空间。
+- 白板总览会根据预览框大小调整文字和细节。框选时可以实时看到选中的卡片，白板标题也支持换行。
+- 修复了粘贴后光标停在文字前、插入图片多出空行，以及用快捷键打开浮动卡片后需要再次双击才能编辑的问题。
+- 原「收件箱」更名为「阅读台」。AI 助手会显示当前使用的资料范围，可以从首页继续最近的对话。
+- 改进了 Obsidian 文件夹导入、本地 Codex 启动检测和桌面更新提示。
+
+<details>
+<summary>English</summary>
+
+- Open the top-left space menu to create, switch, rename or reorder workspaces. Restore a workspace from Deleted.
+- Cards, whiteboards, tags, journals, tasks, search and AI chats stay separate. New workspaces are local to this device. Only the original workspace supports cloud backup.
+- Switch workspaces in the same desktop window and resume where you left off. Large libraries open faster and identical attachments share one copy on disk.
+- Whiteboard previews adapt to the available space. See cards selected as you drag and use multiple lines in board titles.
+- Pasting now leaves the cursor after the text. Inserting images no longer adds a blank line. Edit a card directly after opening it in a popup with the keyboard.
+- The AI assistant shows which sources it will use and lets you resume recent conversations from its home screen. The Chinese name for Inbox is now 阅读台.
+- Improved Obsidian folder imports, local Codex detection and desktop update notifications.
+
+</details>
+
 ## [v0.1.0-beta.29](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.29) · 2026-12-15
 
 - 网页版按账户分开保存笔记。早期本地笔记可在原浏览器中导出，再恢复到个人账户。修复了输入后立即刷新可能丢失卡片的问题。
