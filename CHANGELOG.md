@@ -4,6 +4,29 @@
 
 <!-- hikabase:updates -->
 
+## [v0.1.0-beta.32](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.32) · 2026-12-18
+
+- 首次设置和 AI 设置新增 DeepSeek 快速连接。粘贴密钥即可验证并保存，验证失败会保留原连接。
+- 白板首页新增最近访问栏和列表视图。悬停预览白板，一键在地图中定位，也可以按名称、打开时间或修改时间排序。
+- 左侧栏的「已固定」和「最近打开」可分别折叠，拖动标签即可固定或取消固定。修复从地图和快捷导航打开白板后漏记或顺序不对的问题。
+- 从卡片边缘拖出连线，单击调整线型和两端箭头，双击直接输入文字。白板快捷导航中的新建与重命名也有了明确的确认步骤。
+- 白板侧栏可在全部、相关和最近的卡片间切换。根据当前白板或选中内容在本地查找关联卡片，预览后可直接拖入白板。
+- 阅读台新增 RSS 订阅发现、相似文章分组和本地推荐。可以撤销推荐反馈，译文支持 Markdown，AI 提炼后可直接查看卡片草稿。
+- 修复部分设备因无法访问安全存储而不能继续使用已验证登录的问题。设置中可以查看当前版本。
+
+<details>
+<summary>English</summary>
+
+- Connect DeepSeek in first-run setup or AI settings. Paste your key to verify and save it. Failed checks leave your existing connection intact.
+- Preview recent whiteboards on hover, locate them on the map, or switch to a list sorted by name, last opened or last modified.
+- Collapse Pinned and Recently opened independently. Drag tabs between groups to pin or unpin them. Board visits from the map and quick navigation now appear in the correct order.
+- Drag from a card edge to connect cards. Click a line to style it or change arrowheads, and double-click to add text. Quick navigation now asks for a name when creating or renaming a whiteboard.
+- Browse all, related or recent cards in the side panel. Find related notes locally using the current board or selection, preview them and drag them onto the board.
+- Discover feeds, group similar articles and get local recommendations in the reading desk. Undo feedback, read formatted Markdown translations and review AI-generated card drafts.
+- Fixed a desktop sign-in issue when secure storage is unavailable. Settings now shows the installed version.
+
+</details>
+
 ## [v0.1.0-beta.31](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.31) · 2026-12-16
 
 - 在白板右侧阅读 PDF 或卡片时，新高亮会直接放到当前白板。撤销一次即可同时移除高亮和对应的白板卡片。
