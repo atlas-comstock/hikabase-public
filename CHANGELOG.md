@@ -4,6 +4,23 @@
 
 <!-- hikabase:updates -->
 
+## [v0.1.0-beta.33](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.33) · 2026-12-18
+
+- 阅读台书架可导入 Markdown、TXT、微信读书和 Kindle 摘录。同一本书的不同版本可以关联，保留各自的阅读位置。
+- 桌面版支持在应用内打开微信读书等阅读网站，可将网页停靠在侧栏，边读边记。修复部分已收藏书籍重新打开时显示 404 的问题。
+- 在线书籍加入书架后会出现在「继续阅读」。支持自动获取封面，右键可更换封面，缩略图仅保存在本机。
+- 改善大型工作区从书架和卡片浮窗移到废纸篓时的响应，并显示处理进度。
+
+<details>
+<summary>English</summary>
+
+- Import Markdown, TXT, WeRead notes and Kindle highlights into Bookshelf. Group editions while keeping each reading position.
+- Open reading sites such as WeRead in the desktop app and dock a live page beside your notes. Fixed a 404 when reopening some saved books.
+- Saved online books appear in Continue Reading. Fetch covers automatically or change them from the context menu. Thumbnails stay on this device.
+- Keep Bookshelf and card popups responsive while moving items to Trash in large desktop workspaces.
+
+</details>
+
 ## [v0.1.0-beta.32](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.32) · 2026-12-18
 
 - 首次设置和 AI 设置新增 DeepSeek 快速连接。粘贴密钥即可验证并保存，验证失败会保留原连接。
