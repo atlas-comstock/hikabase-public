@@ -4,6 +4,23 @@
 
 <!-- hikabase:updates -->
 
+## [v1.0.0](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.0.0) · 2026-12-21
+
+- Hikabase 首个正式版。把阅读摘录变成卡片，在白板上连接想法，再用 AI 追问。笔记保存在本机。
+- 桌面版新增创始用户激活码。打开「设置 → 授权」输入 HIKA 开头的激活码，试用到期后也可以选择「已有授权码」。
+- 每个创始激活码可登记 3 台电脑。每台首次激活需联网，无需注册，之后本地功能可永久离线使用。云服务另计。
+- 保留原有永久授权和订阅。升级前建议导出完整工作区备份，换机时请保留激活码。
+
+<details>
+<summary>English</summary>
+
+- The first stable release of Hikabase. Turn highlights into cards, connect ideas on a whiteboard and explore them with AI. Notes stay on your device.
+- Activate a founder code starting with HIKA in Settings → License, or choose “I have a license code” after the trial ends.
+- Register up to three computers per founder code. Activate each once online without an account, then use local features offline permanently. Cloud services are separate.
+- Existing perpetual licenses and subscriptions remain valid. Export a full workspace backup before upgrading and keep your code for new computers.
+
+</details>
+
 ## [v0.1.0-beta.33](https://github.com/atlas-comstock/hikabase-public/releases/tag/v0.1.0-beta.33) · 2026-12-18
 
 - 阅读台书架可导入 Markdown、TXT、微信读书和 Kindle 摘录。同一本书的不同版本可以关联，保留各自的阅读位置。
