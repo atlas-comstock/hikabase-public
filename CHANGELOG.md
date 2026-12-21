@@ -4,6 +4,25 @@
 
 <!-- hikabase:updates -->
 
+## [v1.0.1](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.0.1) · 2026-12-21
+
+- 白板侧栏可固定推荐依据，切换卡片时保留相关列表。按住 Shift 连选多张卡片，批量添加到白板。
+- 桌面版支持本地语义推荐。在「相关 → … → 推荐设置」下载模型。索引和反馈只保存在本机，换机后重新建立索引。
+- 引用支持连续换行、折叠和多级嵌套。改进折叠标题、代码块和浮窗编辑，修复全选后无法清空卡片的问题。
+- PDF 摘录可直接编辑，避免重复创建高亮卡片。支持把摘录整理到脑图，或将卡片导出为图片。
+- 可按工作区精简侧栏，使用笔记卡片作为 AI 技能。桌面安装包也更小了。
+
+<details>
+<summary>English</summary>
+
+- Pin the recommendation source while switching cards. Shift-select a range to add multiple cards to a board.
+- Enable on-device semantic recommendations in Related → … → Recommendation settings. Indexes and feedback stay local. Each device builds its own index.
+- Continue, collapse and nest quotes. Improved folding headings, code blocks and popup editing. Select All followed by Delete now clears the card.
+- Edit PDF excerpts directly without duplicating highlight cards. Organize excerpts in mind maps and export cards as images.
+- Customize the sidebar per workspace and use notes as AI skills. Desktop downloads are smaller.
+
+</details>
+
 ## [v1.0.0](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.0.0) · 2026-12-21
 
 - Hikabase 首个正式版。把阅读摘录变成卡片，在白板上连接想法，再用 AI 追问。笔记保存在本机。
