@@ -1,0 +1,25 @@
+name: 功能建议 / Feature request
+description: 说明你想解决的问题，而不只是做法。/ Describe the problem, not only the solution.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么 / What are you trying to do
+      description: 现在卡在哪一步？/ Which step blocks you today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望怎么做 / What you would like
+  - type: textarea
+    id: workaround
+    attributes:
+      label: 目前的替代做法 / Current workaround
+  - type: input
+    id: version
+    attributes:
+      label: Hikabase 版本 / Version
+      placeholder: 1.1.0

@@ -1,0 +1,59 @@
+name: Bug 报告 / Bug report
+description: 报告一个问题，请附上系统和版本信息。/ Report a problem with your OS and version.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索已有 Issue。不要粘贴私密笔记、附件或个人密钥。
+        Search existing issues first. Do not paste private notes, attachments or keys.
+  - type: input
+    id: version
+    attributes:
+      label: Hikabase 版本 / Version
+      description: 设置 → 关于，或安装包文件名。/ Settings → About, or the installer file name.
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 系统 / Platform
+      options:
+        - macOS (Apple Silicon)
+        - Windows (x64)
+        - 网页版 / Web
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 写得越具体越好。/ The more exact, the better.
+      placeholder: |
+        1. 打开 …
+        2. 点击 …
+        3. 看到 …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果 / Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果 / What happened
+      description: 可以附截图或错误提示，注意遮盖私人内容。/ Screenshots or error text are welcome. Hide private content.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 确认 / Confirmation
+      options:
+        - label: 内容里没有私密笔记、附件或密钥。/ No private notes, attachments or keys.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 下载与版本说明 / Downloads and release notes
+    url: https://github.com/atlas-comstock/hikabase-public/releases
+    about: 安装包、校验值和每个版本的更新内容。/ Installers, checksums and per-version changes.
+  - name: 官网 / Website
+    url: https://hikabase.hika.fyi
+    about: 功能介绍、价格和常见问题。/ Features, pricing and common questions.
+  - name: 安全问题 / Security
+    url: https://github.com/atlas-comstock/hikabase-public/security/advisories/new
+    about: 请私下报告，不要粘贴私密内容。/ Report privately and leave out private content.

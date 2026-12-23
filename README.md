@@ -1,66 +1,189 @@
 # Hikabase
 
-Hikabase 是一个本地优先的阅读与知识工作区。把文章、书籍和对话带进收件箱，把值得留下的内容整理成卡片，再用白板连接想法。日常笔记保存在本机，AI 与云备份可按需连接。
+本地优先的 AI 笔记、白板与阅读器。把 PDF、EPUB、RSS 和网页带进收件箱，把值得留下的内容存成卡片，再在白板上连起想法。笔记保存在本机；AI、云备份和同步按需连接。
 
-**[下载安装包](https://github.com/atlas-comstock/hikabase-public/releases)　·　[更新日志](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)**
+**简体中文** ｜ [English](#english)
 
-更新日志按版本列出新功能、使用方法和修复。各版本支持的系统与架构以对应 Release 的附件为准。
+[下载安装包](https://github.com/atlas-comstock/hikabase-public/releases)　·　[官网](https://hikabase.hika.fyi)　·　[网页版](https://app.hika.fyi)　·　[更新日志](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)　·　[问题反馈](https://github.com/atlas-comstock/hikabase-public/issues)
 
-## 从这里开始
+## 下载
 
-1. 首次打开时，选择简体中文或 English、浅色或深色主题、阅读字号。可以跳过 AI 设置，也可以从常规设置重新打开首次设置。
-2. 从收件箱导入一本 PDF 或 EPUB，订阅一个 RSS 源，或者直接新建卡片。
-3. 阅读时选中一段重要内容，将它高亮或保存为卡片。把几张相关卡片放到同一张白板上，画出它们的关系。
+| 平台 | 文件 | 说明 |
+| --- | --- | --- |
+| macOS（Apple Silicon） | `Hikabase-<版本>-mac-arm64.zip` | 解压后把 Hikabase 拖到「应用程序」。当前安装包未签名、未公证，首次打开请右键点击图标选「打开」。 |
+| Windows（x64） | `Hikabase-<版本>-windows-x64.exe` | 单用户安装包，按提示安装。未签名版本，Windows 可能弹出安全提示。 |
+| 网页版 | [app.hika.fyi](https://app.hika.fyi) | 无需安装，数据保存在浏览器本地；桌面版功能更完整。 |
 
-## 卡片、白板与日常记录
+每个 Release 都附带 `SHA256SUMS`，可以校验下载文件是否完整：
 
-- **卡片编辑**支持富文本、Markdown 输入、嵌套列表、待办、引用、代码块和表格。可以插入图片、音频或其他附件，渲染 LaTeX 公式与 Mermaid 图表，并按需复制带格式的内容或 Markdown。
-- **引用与整理**支持链接或嵌入已有卡片、查看反向链接与卡片所在白板。卡片库支持搜索、多选、排序和保存组合筛选。标签库支持正文内标签、自定义属性、表格筛选和 CSV 导出。
-- **白板**可以摆放卡片、文件、文字、思维导图、分区和子白板，添加连线或自由笔迹。同一张卡片可放在不同白板上共用正文。框选后可批量操作，迷失在大画布上时可以一键回到内容。
-- **日记与待办**按日期记录内容，通过日历回看；卡片和日记里的待办可在收件箱集中处理。常用结构可保存为模板。已删除的内容可以从回收站找回，卡片可查看版本历史。
-- **本地 Markdown**可直接打开 `.md` 或 `.markdown` 文件，用卡片的富文本编辑体验修改后保存回原文件，也可另存为。macOS 可通过 Finder 的「打开方式」选用 Hikabase。
+```sh
+shasum -a 256 -c SHA256SUMS
+```
 
-## 收件箱与阅读
+## 第一次打开
 
-| 入口 | 可以做什么 |
-| --- | --- |
-| AI 会话 | 从问题或资料开始独立会话，在后续追问中保留上下文。重要回答、选段和图表可以保存为卡片。 |
-| 文件 | 导入、查找和筛选 PDF、EPUB。用弹窗阅读，查看目录，在文本上高亮、划线或写批注，并从笔记返回出处。文件也可以在卡片库或白板中使用。 |
-| RSS | 订阅和管理来源，按来源、关键词、未读状态筛选和加载更多已抓取文章。支持稍后读、归档、取消订阅和清理文章。阅读时可高亮、另建卡片或围绕选段提问。 |
-| 定期阅读 | 设置感兴趣的主题和频率。应用运行时可按计划搜索网页并生成带原文链接的阅读简报，也可以手动运行。生成简报需要可用的 AI 配置和网络。 |
-| 卡片与待办 | 暂存待整理的卡片，集中查看、完成或恢复待办。 |
+1. 选择界面语言（简体中文 / English）、主题和阅读字号。AI 可以稍后在「设置」里配置。
+2. 从收件箱导入一本 PDF 或 EPUB、订阅一个 RSS 源，或者直接新建一张卡片。
+3. 阅读时选中重要段落，把它高亮或存成卡片；把相关的几张卡片放进同一张白板。
 
-网页也可以直接保存为卡片，在应用里阅读可提取的正文，并通过原始链接返回网页。图片支持放大查看。
+## 主要功能
 
-## AI 学习与研究
+### 收件箱与阅读
 
-- **从具体内容提问。**可以选中文字、以整张卡片为上下文，或在白板上选中多张卡片一起提问。支持摘要、翻译卡片、解释概念、举例、讨论适用边界和针对回答的继续追问。PDF、网页和 RSS 的可用正文也可以作为上下文。
-- **把回答变成可复用的笔记。**从回答中的线索继续探索，查看概念关系图、MECE 分类图、推理图和四象限图。可把回答、选段和图表保存为卡片。配置相应模型后，还可以提取图片或 PDF 中的文字，并转写语音附件。
-- **选择 AI 连接。**根据平台和已安装工具，可连接本机的 Codex CLI、Claude Code 或 Pi，也可配置兼容的模型 API。通过 MCP 可以把工作区连给支持该协议的客户端，按需启用和授权。AI 请求的上下文和处理方式取决于你选择的工具与服务。
+- **文件**：导入 PDF、EPUB，弹窗阅读，查看目录，在正文上高亮、划线、写批注，并从笔记回到原文出处。
+- **RSS**：订阅和管理来源，按来源、关键词或未读状态筛选；支持稍后读、归档和清理。阅读中可高亮、另建卡片或围绕选段提问。
+- **网页与微信文章**：保存为卡片后在应用内阅读可提取的正文，并能回到原始链接。
+- **定期阅读**：按设置的主题和频率生成带原文链接的阅读简报，也可以手动运行。
+- **AI 会话**：从一个问题或一份资料开始独立会话，重要回答、选段和图表可以存成卡片。
 
-## 预测与复盘
+### 卡片与白板
 
-为一个可明确判断的事件设置截止日期、结果标准和 1%–99% 的概率，可附上理由和相关卡片。发现新信息后追加观察或修订概率，初始判断与每次修订都会保留。到期后可以标记发生、未发生或作废。校准分析用 Brier Score 和概率区间图比较初始判断、最后一次有效修订与实际结果。
+- **卡片编辑**：富文本、Markdown 输入、嵌套列表、待办、引用、代码块和表格；支持图片、音频和附件，LaTeX 公式与 Mermaid 图表。
+- **引用与整理**：链接或嵌入已有卡片，查看反向链接和卡片所在白板。卡片库支持搜索、多选、排序和保存筛选组合；标签库支持自定义属性和 CSV 导出。
+- **白板**：卡片、文件、文字、思维导图、分区和子白板自由摆放，可添加连线和手写笔迹。同一张卡片可以放在多张白板上共用正文。
+- **日记与待办**：按日期记录，用日历回看；卡片和日记里的待办可以在收件箱统一处理。
+- **本地 Markdown**：直接打开 `.md` / `.markdown` 文件，用卡片编辑器修改后存回原文件。
 
-## 搜索与快捷键
+### AI 学习与研究
 
-| macOS 快捷键 | 操作 |
-| --- | --- |
-| `⌘O` | 快速查找并打开卡片、白板等内容 |
-| `⌘K` | 打开命令面板 |
-| `⌘N` | 新建卡片 |
-| `⌘S` | 在本地 Markdown 编辑窗口保存文件 |
+- 以选中文字、整张卡片、白板上多张卡片，或 PDF、网页、RSS 正文作为上下文提问。
+- 回答可以继续追问，也可以生成概念关系图、分类图、推理图和四象限图，并保存为卡片。
+- 连接方式自选：本机的 Codex CLI、Claude Code 或 Pi，或兼容的模型 API。通过 MCP 可以把工作区接给支持该协议的客户端。
 
-Windows 使用相应的 Ctrl 快捷键。搜索支持类别筛选，快速打开结果时可就地预览。
+### 预测与复盘
 
-## 导入、备份与授权
+为一个能明确判断的事件设置截止日期、判断标准和概率，之后追加观察、修订概率。到期后标记结果，用 Brier Score 和概率区间图对比初始判断、最后一次修订与实际结果。
 
-- **导入已有笔记。**支持 Obsidian 文件夹、Notion 的 Markdown & CSV 导出、Markdown 或纯文本文件，以及 Heptabase 的工作区备份。导入保留支持的正文、附件和引用。工作区备份导入会先显示范围和替换提示。
-- **导出与恢复。**可导出 Markdown 和原始附件，也可以生成包含版本历史和附件的完整工作区 ZIP。恢复完整备份前会保留本地恢复副本。
-- **可选云备份。**启用后可自动增量备份工作区，并在其他设备登录同一账号恢复。RSS 订阅纳入备份，普通抓取缓存由设备重新获取。各设备可单独暂停自动备份。
-- **桌面授权。**新用户可试用 14 天。试用到期后可订阅 Pro、激活永久授权或导出备份。旧版永久授权继续有效。
-- **创始用户计划。**限量 1,000 份。请使用 v1.0.0 或更高版本，在「设置 → 授权」输入 HIKA 开头的激活码。每码可登记 3 台电脑，每台首次激活需联网，无需登录。此后可永久离线使用本地功能。请保留激活码，清除应用数据后可能需要联系发放方释放旧设备名额。云服务需单独开通。
+## 本地优先
+
+- 笔记、附件索引、版本历史和恢复快照保存在本机 SQLite；附件按 SHA-256 存为不可变文件。默认目录：macOS 为 `~/Library/Application Support/Hikabase`，Windows 为 `%APPDATA%\Hikabase`。
+- 可以完全不联网、不登录、不配置 AI 也能使用全部本地功能。
+- AI 请求使用你自己配置的服务和密钥，密钥保存在本机私有文件中，不进入备份归档。
+- 云备份是可选项，按设备单独暂停。
+
+## 导入、导出与备份
+
+- **导入**：Obsidian 文件夹、Notion 的 Markdown & CSV 导出、Markdown / 纯文本文件，以及 Heptabase 工作区备份。
+- **导出**：Markdown 和原始附件，或包含版本历史与附件的完整工作区 ZIP。
+- **恢复**：恢复完整备份前会先保留本地恢复副本；主库损坏时可以确认后从恢复副本恢复。
+
+## 授权
+
+- 桌面版新用户可试用 14 天，无需绑卡，不需要账号。试用到期后仍可阅读、复制和导出，编辑变为只读。
+- 到期后可以订阅 Pro，或激活永久授权。已有永久授权继续有效。
+- **创始用户计划**：限量 1,000 份，使用 v1.0.0 或更高版本，在「设置 → 授权」输入 HIKA 开头的激活码。每码可登记 3 台电脑，首次激活需联网，之后可以离线使用。云服务需单独开通。
 
 ### 长期使用承诺
 
-如果有一天 Hikabase 停止运营，我们会发布一个无需联网激活的最终桌面版。即使换了电脑，你也能终身使用本地功能，继续阅读、编辑和导出自己的笔记。
+如果有一天 Hikabase 停止运营，我们会发布一个无需联网激活的最终桌面版。换了电脑也能继续阅读、编辑和导出自己的笔记。
+
+## 系统要求与已知限制
+
+- macOS 安装包目前只提供 Apple Silicon 版本，且未签名、未公证。
+- Windows 版本为 x64 未签名安装包，尚未做 Windows 11 客户端、输入法和高分屏的完整验证。
+- 目前没有自动更新服务器，新版本需手动下载安装。
+- 网页版使用浏览器本地存储，与桌面版的工作区互相独立。
+
+## 反馈
+
+- 问题、建议和功能需求请开 [Issue](https://github.com/atlas-comstock/hikabase-public/issues)，附上系统版本、Hikabase 版本和复现步骤。
+- 涉及数据或安全的问题，请先通过 Issue 说明影响范围，不要在公开内容里粘贴私密笔记或个人密钥。
+
+## 关于本仓库
+
+本仓库只用于发布安装包和收集反馈，不包含应用源代码。Hikabase 为闭源商业软件，文档、截图和名称版权归 Hikabase 所有。第三方软件与字体许可随应用附带。版本变更见 [CHANGELOG.md](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)。
+
+---
+
+# English
+
+A local-first reading and knowledge workspace for notes, whiteboards and AI. Bring PDFs, EPUBs, RSS feeds and web pages into an inbox, keep what matters as cards, and connect the cards on a whiteboard. Notes stay on your machine. AI, cloud backup and sync are optional.
+
+[Download](https://github.com/atlas-comstock/hikabase-public/releases)　·　[Website](https://hikabase.hika.fyi)　·　[Web app](https://app.hika.fyi)　·　[Changelog](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)　·　[Issues](https://github.com/atlas-comstock/hikabase-public/issues)
+
+## Download
+
+| Platform | File | Notes |
+| --- | --- | --- |
+| macOS (Apple Silicon) | `Hikabase-<version>-mac-arm64.zip` | Unzip and move Hikabase to Applications. The build is unsigned and not notarized, so right-click the icon and choose Open the first time. |
+| Windows (x64) | `Hikabase-<version>-windows-x64.exe` | Per-user installer. Unsigned build, so Windows may show a security prompt. |
+| Web | [app.hika.fyi](https://app.hika.fyi) | No install. Data stays in the browser and is separate from the desktop workspace. |
+
+Each release includes `SHA256SUMS` so you can check the downloads:
+
+```sh
+shasum -a 256 -c SHA256SUMS
+```
+
+## First steps
+
+1. Pick the interface language, theme and reading size. You can set up AI later in Settings.
+2. Import a PDF or EPUB, subscribe to an RSS feed, or create a card.
+3. Select a passage while reading, highlight it or save it as a card, then put related cards on a whiteboard.
+
+## What it does
+
+### Inbox and reading
+
+- **Files**: import PDFs and EPUBs, read them in a window, follow the table of contents, highlight, underline and annotate, and jump back from a note to its source.
+- **RSS**: subscribe to feeds, filter by source, keyword or unread state, keep for later, archive or clean up. Highlight, save a card or ask about a passage while reading.
+- **Web and WeChat articles**: save a page as a card, read the extracted text in the app, and return to the original link.
+- **Scheduled reading**: build briefs on the topics and schedule you set, with links to the sources, or run one on demand.
+- **AI sessions**: start from a question or a source, keep the thread of a conversation, and save answers, selections and diagrams as cards.
+
+### Cards and whiteboards
+
+- **Card editor**: rich text, Markdown input, nested lists, todos, quotes, code blocks and tables, with images, audio and attachments, LaTeX math and Mermaid diagrams.
+- **Linking and organising**: link or embed existing cards, see backlinks and the whiteboards a card sits on. The card library supports search, multi-select, sorting and saved filters; the tag library supports custom properties and CSV export.
+- **Whiteboards**: place cards, files, text, mind maps, sections and child whiteboards, and draw connectors or freehand strokes. One card can appear on several whiteboards and share the same body.
+- **Journals and todos**: write by date and browse with the calendar. Todos from cards and journals collect in the inbox.
+- **Local Markdown**: open `.md` and `.markdown` files directly, edit them in the card editor and save back to the same file.
+
+### AI study and research
+
+- Ask with a selection, a whole card, several cards on a whiteboard, or the text of a PDF, page or feed item as context.
+- Follow up on an answer, or ask for a concept map, classification, reasoning map or four-quadrant view, and save it as a card.
+- Choose the connection: a local Codex CLI, Claude Code or Pi, or a compatible model API. MCP lets clients that support the protocol work with the workspace.
+
+### Predictions and review
+
+Set a deadline, a clear resolution rule and a probability for an event, then add observations and revisions. Resolve it when it is due and compare your first estimate, your last revision and the result with a Brier score and a probability chart.
+
+## Local first
+
+- Notes, attachment index, version history and recovery snapshots live in local SQLite. Attachments are stored as immutable files by SHA-256. Data directory: `~/Library/Application Support/Hikabase` on macOS, `%APPDATA%\Hikabase` on Windows.
+- Every local feature works without an account, a network connection or a configured AI provider.
+- AI requests use the service and key you configure. Keys stay in a private local file and are not included in backup archives.
+- Cloud backup is optional and can be paused per device.
+
+## Import, export and backup
+
+- **Import**: Obsidian folders, Notion Markdown & CSV exports, Markdown and plain text files, and Heptabase workspace backups.
+- **Export**: Markdown with original attachments, or a full workspace ZIP with version history and attachments.
+- **Restore**: a local recovery copy is kept before a full backup restore, and a damaged main database can be restored from it after you confirm.
+
+## Licensing
+
+- New desktop users get a 14-day trial with no card and no account. When it ends, reading, copying and exporting still work and editing becomes read-only.
+- After the trial you can subscribe to Pro or activate a permanent license. Existing permanent licenses keep working.
+- **Founding user plan**: 1,000 codes. Use v1.0.0 or later, open Settings → License and enter a code that starts with HIKA. Each code covers 3 computers; the first activation on each computer needs a network connection, and local features keep working offline afterwards. Cloud services are separate.
+
+### Long-term commitment
+
+If Hikabase ever shuts down, we will release a final desktop build that needs no online activation. You keep reading, editing and exporting your notes on any computer.
+
+## Requirements and limits
+
+- The macOS build is Apple Silicon only and is unsigned and not notarized.
+- The Windows build is an unsigned x64 installer. Windows 11 client behaviour, input methods and high-DPI screens are not fully verified yet.
+- There is no auto-update server yet, so new versions are installed by hand.
+- The web app keeps data in browser storage, separate from the desktop workspace.
+
+## Feedback
+
+- Open an [issue](https://github.com/atlas-comstock/hikabase-public/issues) with your OS, Hikabase version and the steps to reproduce.
+- For anything involving data or security, describe the impact in the issue first and do not paste private notes or keys in public.
+
+## About this repository
+
+This repository publishes installers and collects feedback. It does not contain the application source. Hikabase is a closed-source commercial product; the documentation, screenshots and name are copyright Hikabase. Third-party software and font notices ship with the app. See [CHANGELOG.md](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md) for version history.
