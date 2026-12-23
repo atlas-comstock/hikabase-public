@@ -4,6 +4,23 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.0](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.0) · 2026-12-23
+
+- 官网上线双语健身 / 运动营养学习工作区示例，含 40+ 节课程，可在本机独立编辑并关注原始文献。
+- 改进微信文章识别：验证码通过后自动进入阅读模式，网页抓取失败时可离线恢复。
+- 读 / 写之间保留选区和草稿，侧边栏切卡时活动标签保持稳定，悬停摘录不再误触编辑。
+- 修复：首行 toggle 格式残留、折叠导航下的高亮搜索框，以及白板节段背景遮挡连接线。
+
+<details>
+<summary>English</summary>
+
+- The website now hosts a bilingual fitness and sports-nutrition workspace with 40+ sessions, editable locally with live source feeds.
+- Detect readable WeChat articles after verification and recover incomplete web captures offline.
+- Preserve selections and drafts across reading and writing. Keep active sidebar tabs stable and avoid editing excerpts on hover.
+- Fix: first-row toggle formatting leaks, highlight search covered by collapsed navigation, and whiteboard connections hidden under section backgrounds.
+
+</details>
+
 ## [v1.0.1](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.0.1) · 2026-12-21
 
 - 白板侧栏可固定推荐依据，切换卡片时保留相关列表。按住 Shift 连选多张卡片，批量添加到白板。
