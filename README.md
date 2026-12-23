@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/hikabase.png" width="88" alt="Hikabase"></p>
+
 # Hikabase
 
 本地优先的 AI 笔记、白板与阅读器。把 PDF、EPUB、RSS 和网页带进收件箱，把值得留下的内容存成卡片，再在白板上连起想法。笔记保存在本机；AI、云备份和同步按需连接。
@@ -5,6 +7,12 @@
 **简体中文** ｜ [English](#english)
 
 [下载安装包](https://github.com/atlas-comstock/hikabase-public/releases)　·　[官网](https://hikabase.hika.fyi)　·　[网页版](https://app.hika.fyi)　·　[更新日志](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)　·　[问题反馈](https://github.com/atlas-comstock/hikabase-public/issues)
+
+| 阅读 PDF 与 EPUB / Reading | 白板 / Whiteboard |
+| --- | --- |
+| <img src="docs/images/reader.webp" alt="在 PDF 正文上高亮并写批注"> | <img src="docs/images/whiteboard.webp" alt="白板上连接的卡片与连线"> |
+| **AI 问答 / AI chat** | **RSS 收件箱 / RSS inbox** |
+| <img src="docs/images/ai.webp" alt="围绕资料提问并保存回答"> | <img src="docs/images/rss.webp" alt="按来源筛选的 RSS 文章列表"> |
 
 ## 下载
 
