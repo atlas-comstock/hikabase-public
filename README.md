@@ -8,11 +8,7 @@
 
 [下载安装包](https://github.com/atlas-comstock/hikabase-public/releases)　·　[官网](https://hikabase.hika.fyi)　·　[网页版](https://app.hika.fyi)　·　[更新日志](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)　·　[问题反馈](https://github.com/atlas-comstock/hikabase-public/issues)
 
-| 阅读 PDF 与 EPUB / Reading | 白板 / Whiteboard |
-| --- | --- |
-| <img src="docs/images/reader.webp" alt="在 PDF 正文上高亮并写批注"> | <img src="docs/images/whiteboard.webp" alt="白板上连接的卡片与连线"> |
-| **AI 问答 / AI chat** | **RSS 收件箱 / RSS inbox** |
-| <img src="docs/images/ai.webp" alt="围绕资料提问并保存回答"> | <img src="docs/images/rss.webp" alt="按来源筛选的 RSS 文章列表"> |
+<img src="docs/images/board-zh.webp" alt="白板上用连线连接的卡片：街道的夏天">
 
 ## 下载
 
@@ -108,6 +104,8 @@ shasum -a 256 -c SHA256SUMS
 A local-first reading and knowledge workspace for notes, whiteboards and AI. Bring PDFs, EPUBs, RSS feeds and web pages into an inbox, keep what matters as cards, and connect the cards on a whiteboard. Notes stay on your machine. AI, cloud backup and sync are optional.
 
 [Download](https://github.com/atlas-comstock/hikabase-public/releases)　·　[Website](https://hikabase.hika.fyi)　·　[Web app](https://app.hika.fyi)　·　[Changelog](https://github.com/atlas-comstock/hikabase-public/blob/master/CHANGELOG.md)　·　[Issues](https://github.com/atlas-comstock/hikabase-public/issues)
+
+<img src="docs/images/board-en.webp" alt="Cards connected by labelled arrows on a whiteboard: Summer on the street">
 
 ## Download
 
