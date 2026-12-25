@@ -4,6 +4,19 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.3](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.3) · 2026-12-25
+
+- 双向链接功能试用中：统一卡片 Info 显示被引用、引用了、所属白板和引用原文；支持悬停预览、跳转原文、前进后退和恢复阅读位置，并可发现未链接提及、查看局部关系图一键生成白板，以及从回收站恢复失效引用的目标卡片。白板引用连线可选择始终显示、仅选中时显示或隐藏，引用关系改为增量索引。
+- 本地 MCP 扩充至 102 个工具，新增工作区管理与切换、标签库与标签视图、白板文字与分区、连接查询与编辑、卡片模板、高亮、版本恢复及白板搜索等能力。
+
+<details>
+<summary>English</summary>
+
+- Bidirectional links are in trial: the unified card Info panel shows backlinks, outgoing links, parent whiteboards and quoted text. Preview links on hover, jump to the source, move back and forward, and restore reading position. Find unlinked mentions, open a local graph to create a whiteboard in one click, and restore a missing target card from Trash. Whiteboard reference lines can always show, show only for selected cards, or hide. Reference relationships now use an incremental index.
+- Local MCP now exposes 102 tools, adding workspace management and switching, tags and tag views, whiteboard text and sections, connection queries and edits, card templates, highlights, version restore and whiteboard search.
+
+</details>
+
 ## [v1.1.2](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.2) · 2026-12-25
 
 - 重新打包 macOS 桌面版，修复构建时第三方声明收集在依赖树异常时中断的问题。
