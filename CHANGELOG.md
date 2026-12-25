@@ -4,6 +4,17 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.2](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.2) · 2026-12-25
+
+- 重新打包 macOS 桌面版，修复构建时第三方声明收集在依赖树异常时中断的问题。
+
+<details>
+<summary>English</summary>
+
+- Repackage the macOS desktop build; fix third-party notice collection aborting when the dependency tree reports problems.
+
+</details>
+
 ## [v1.1.1](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.1) · 2026-12-25
 
 - 白板、卡片与搜索的交互与撤销性能大幅提升：拖动吸附、实例与连线、全板总览、侧栏切换等路径优化，修正多处正确性与边界问题。
