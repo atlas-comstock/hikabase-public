@@ -4,6 +4,17 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.1](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.1) · 2026-12-25
+
+- 白板、卡片与搜索的交互与撤销性能大幅提升：拖动吸附、实例与连线、全板总览、侧栏切换等路径优化，修正多处正确性与边界问题。
+
+<details>
+<summary>English</summary>
+
+- Major performance and correctness improvements across whiteboards, cards and search: faster drag snapping, instance and link operations, full-board overview and sidebar switching.
+
+</details>
+
 ## [v1.1.0](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.0) · 2026-12-23
 
 - 官网上线双语健身 / 运动营养学习工作区示例，含 40+ 节课程，可在本机独立编辑并关注原始文献。
