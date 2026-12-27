@@ -4,6 +4,23 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.4](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.4) · 2026-12-27
+
+- 正文段落可聚焦为独立页面，并用行内标签填写属性、复用字段和套用内容模板。标签页新增全部记录、内容块看板、继承类型与默认值、完成规则、动态查询，以及在白板上订阅和复习的标签视图。日记段落可按需转为卡片。
+- 新增工作台，集中显示待办、日历、最近访问和动态查询；支持添加待办、自定义组件并固定标签筛选。阅读器可切换滚动、单页和双页布局及主题、字号，EPUB 支持全文章节搜索；阅读高亮和批注可直接添加标签。
+- 新增 Hikabase Clipper Chrome / Edge 扩展：可剪藏网页正文、选中内容或当前可见画面并附带图片，生成 .hikaclip 文件后拖入 Hikabase 保存到收件箱；支持小红书图文笔记，并在同一网址已有正文时提示替换。扩展需在扩展管理页以开发者模式加载，源码与说明位于 extension/ 目录。
+- 编辑器新增 /card、/board、/query 和 /标签视图 快捷命令，并改进书签和链接预览。网页被网站的嵌入限制拦截时会显示说明。
+
+<details>
+<summary>English</summary>
+
+- Focus any paragraph from the body into its own page, add inline tags, fill properties, share fields and apply content templates. Tags now offer All records, a block table and Kanban, tag inheritance with defaults and completion rules, dynamic queries, and tag views you can subscribe to and review on whiteboards. Turn journal paragraphs into cards when needed.
+- A new Dashboard brings together tasks, calendar, recent items and dynamic queries. Add tasks, customize widgets and pin saved tag filters. Readers can switch between scroll, single-page and two-page layouts, themes and text sizes. EPUB supports full-book search, and highlights or notes can be tagged directly.
+- New Hikabase Clipper extension for Chrome and Edge: capture an article, a selection or the visible screen with images, then drag the .hikaclip file into Hikabase to save it to Inbox. Supports Xiaohongshu image posts and warns before replacing an existing capture of the same URL. Load the unpacked extension in developer mode; source and instructions are in extension/.
+- The editor adds /card, /board, /query and /tag view commands, with improved bookmark and link previews. Embedded pages now show a notice when a site blocks them.
+
+</details>
+
 ## [v1.1.3](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.3) · 2026-12-25
 
 - 双向链接功能试用中：统一卡片 Info 显示被引用、引用了、所属白板和引用原文；支持悬停预览、跳转原文、前进后退和恢复阅读位置，并可发现未链接提及、查看局部关系图一键生成白板，以及从回收站恢复失效引用的目标卡片。白板引用连线可选择始终显示、仅选中时显示或隐藏，引用关系改为增量索引。
