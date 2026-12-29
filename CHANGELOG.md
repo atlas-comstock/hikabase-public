@@ -4,6 +4,17 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.6](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.6) · 2026-12-29
+
+- 优化云备份后台同步：降低账户状态轮询频率，减少不必要的网络请求与服务器负担，备份与恢复体验不变。
+
+<details>
+<summary>English</summary>
+
+- Optimized background cloud backup sync: account status now refreshes less frequently, cutting unnecessary network requests and server load without changing backup or restore behavior.
+
+</details>
+
 ## [v1.1.5](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.5) · 2026-12-29
 
 - 打开标签默认进入自定义数据库。卡片、白板、卡片或日记中的内容块和阅读批注可在同一张表格或看板里筛选、排序、编辑属性。点击内容块或批注名称可回到原文。
