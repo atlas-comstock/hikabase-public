@@ -4,6 +4,23 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.5](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.5) · 2026-12-29
+
+- 打开标签默认进入自定义数据库。卡片、白板、卡片或日记中的内容块和阅读批注可在同一张表格或看板里筛选、排序、编辑属性。点击内容块或批注名称可回到原文。
+- 白板中的标签视图新增卡片布局。表格高度可以拖动调整，修改字段会同步到原记录。
+- 调整卡片、日记和阅读器排版。PDF 和 EPUB 的滚动条靠近阅读区边缘，悬停时正文宽度保持不变。
+- 修复切换标签页后撤销操作被导航占用的问题。
+
+<details>
+<summary>English</summary>
+
+- Tags now open in the custom database. Filter, sort and edit cards, whiteboards, blocks from cards or journals, and reading highlights in one table or Kanban board. Open a block or highlight by its title to return to the source.
+- Embedded tag views now offer a card layout and resizable tables. Field edits sync to the original record.
+- Updated typography for cards, journals and readers. Scrollbars stay near the edge of PDF and EPUB reading areas without shifting text on hover.
+- Fixed tab navigation consuming an undo step.
+
+</details>
+
 ## [v1.1.4](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.4) · 2026-12-27
 
 - 正文段落可聚焦为独立页面，并用行内标签填写属性、复用字段和套用内容模板。标签页新增全部记录、内容块看板、继承类型与默认值、完成规则、动态查询，以及在白板上订阅和复习的标签视图。日记段落可按需转为卡片。
