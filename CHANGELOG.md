@@ -10,6 +10,7 @@
 - 白板中的标签视图新增卡片布局。表格高度可以拖动调整，修改字段会同步到原记录。
 - 调整卡片、日记和阅读器排版。PDF 和 EPUB 的滚动条靠近阅读区边缘，悬停时正文宽度保持不变。
 - 修复切换标签页后撤销操作被导航占用的问题。
+- 性能优化：密集白板改为分级渲染，全板总览、小地图平移和超长卡片打开更流畅；长卡按段分组按需排版，数千段笔记打开更快；阅读高亮定位、首页待办和标签视图在大量内容下更轻快。
 
 <details>
 <summary>English</summary>
@@ -18,6 +19,7 @@
 - Embedded tag views now offer a card layout and resizable tables. Field edits sync to the original record.
 - Updated typography for cards, journals and readers. Scrollbars stay near the edge of PDF and EPUB reading areas without shifting text on hover.
 - Fixed tab navigation consuming an undo step.
+- Performance improvements: dense whiteboards now render in tiers, making the full-board overview, minimap panning and very long cards smoother. Long cards lay out paragraphs in groups on demand, so notes with thousands of paragraphs open faster, and highlight locating, home tasks and tag views stay responsive with large amounts of content.
 
 </details>
 
