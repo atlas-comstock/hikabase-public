@@ -4,6 +4,25 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.7](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.7) · 2026-12-30
+
+- 把同一个标签多次拖到白板上，分别设置筛选、排序和布局。卡片、内容块和白板可以一起查看，编辑会同步到原文。
+- 附件可转为行内链接。桌面端可用默认应用编辑 64 MB 以内的常用文档，保存时如原件已变更会保留编辑副本。粘贴的 PDF 支持预览和翻页。
+- 白板工具栏可自定义快捷操作，改进卡片框选和聚焦连线，修复白板标签属性无法填写及 PDF 悬浮操作遮挡阅读的问题。
+- 修复日记引用标题更新、粘贴 Markdown 标题和弹窗跳动问题，补充中文界面翻译，优化标签筛选与排序。
+- MCP 支持在当前白板按矩形范围、指定对象或全部对象建立选区。
+
+<details>
+<summary>English</summary>
+
+- Drag the same tag onto a whiteboard multiple times and filter, sort, or lay out each view independently. Cards, blocks, and boards share one view, with edits synced to the source.
+- Turn attachments into inline links. On desktop, edit supported documents up to 64 MB in the default app. If the original changes, your working copy is preserved. Preview and page through pasted PDFs.
+- Customize whiteboard shortcuts, select cards more efficiently, and follow links in focus mode. Fixed whiteboard tag fields and PDF hover controls that obscured reading.
+- Fixed stale journal reference titles, pasted Markdown headings, and shifting dialogs. Expanded Chinese translations and improved tag filtering and sorting.
+- MCP can select objects on the active whiteboard by rectangle, explicit IDs, or select all.
+
+</details>
+
 ## [v1.1.6](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.6) · 2026-12-29
 
 - 优化云备份后台同步：降低账户状态轮询频率，减少不必要的网络请求与服务器负担，备份与恢复体验不变。
