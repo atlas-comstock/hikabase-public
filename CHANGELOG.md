@@ -4,6 +4,17 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.8](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.8) · 2026-12-30
+
+- 白板卡片放置改为局部更新，避免整板扫描；新增可选使用统计、推广归因与私密反馈，以及双语开发者访谈入口；管理后台支持增长与分析查看。
+
+<details>
+<summary>English</summary>
+
+- Whiteboard card placement now updates locally instead of scanning the whole board; added opt-in usage analytics, referral attribution, private feedback, and bilingual developer interviews, plus growth and analytics views in the admin console.
+
+</details>
+
 ## [v1.1.7](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.7) · 2026-12-30
 
 - 把同一个标签多次拖到白板上，分别设置筛选、排序和布局。卡片、内容块和白板可以一起查看，编辑会同步到原文。
