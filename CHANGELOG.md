@@ -4,6 +4,27 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.9](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.9) · 2026-12-31
+
+- 大幅优化白板平移、全局浏览和卡片打开速度。
+- 降低大型白板及撤销历史的内存占用。
+- 永久授权支持 WebDAV 和 S3 自定义云备份。
+- 图片自适应尺寸，修复粘贴拉伸问题。
+- 简化文件附件显示。
+- 优化 AI 设置与使用体验。
+
+<details>
+<summary>English</summary>
+
+- Greatly improved whiteboard panning, global browsing, and card opening speed.
+- Reduced memory use of large whiteboards and undo history.
+- Perpetual licenses now support custom cloud backup via WebDAV and S3.
+- Images now adapt to size, fixing paste stretching issues.
+- Simplified file attachment display.
+- Improved AI settings and usage experience.
+
+</details>
+
 ## [v1.1.8](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.8) · 2026-12-30
 
 - 白板卡片放置改为局部更新，避免整板扫描；新增可选使用统计、推广归因与私密反馈，以及双语开发者访谈入口；管理后台支持增长与分析查看。
