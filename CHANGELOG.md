@@ -4,6 +4,30 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.11](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.11) · 2027-01-01
+
+- 修复若干稳定性问题。
+
+<details>
+<summary>English</summary>
+
+- Fixed several stability issues.
+
+</details>
+
+## [v1.1.10](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.10) · 2027-01-01
+
+- 大白板浏览、卡片查看和内存占用优化：5,000 卡片快速平移 P95 从 115.7 ms 降至 17.4 ms，10,000 卡片 16.8 ms，1,000 卡片白板热返回 93.7 ms，连续打开 500 次卡片 15.2 ms。
+- 使用统计默认开启且不可关闭，设置中移除该开关。
+
+<details>
+<summary>English</summary>
+
+- Optimized large whiteboard browsing, card viewing, and memory use: 5,000-card pan P95 from 115.7 ms to 17.4 ms; 10,000-card pan 16.8 ms; 1,000-card hot return 93.7 ms; 500 consecutive card opens 15.2 ms.
+- Usage analytics is now always on and cannot be turned off; the toggle has been removed from settings.
+
+</details>
+
 ## [v1.1.9](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.9) · 2026-12-31
 
 - 大幅优化白板平移、全局浏览和卡片打开速度。
