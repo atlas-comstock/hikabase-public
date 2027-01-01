@@ -4,6 +4,37 @@
 
 <!-- hikabase:updates -->
 
+## [v1.1.12](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.12) · 2027-01-01
+
+- 优化上万张卡片的白板浏览体验，减少后台同步带来的卡顿。
+- 避免重复计算未发生变化的卡片高度。
+- 50,000 张卡片场景下，单卡高度更新与云变更判断耗时从 27.63 ms 降至 3.13 ms，提升约 8.8 倍。
+- 加快大型工作区的备份压缩。
+- 支持大附件并行下载与恢复。
+- 优化断点续传，减少重复传输。
+- 优化 WebDAV、S3 兼容存储的增量备份。
+- 减少重复分块的网络请求及内存开销。
+- 修复云端恢复后可能再次保存旧工作区的问题。
+- 加强本地缓存完整性检查，损坏文件自动重新下载。
+- 改进上传失败处理，避免生成不完整的备份索引。
+
+<details>
+<summary>English</summary>
+
+- Large whiteboards with tens of thousands of cards browse more smoothly, with less lag from background sync.
+- Hikabase avoids recalculating card heights that did not change.
+- On a 50,000-card board, updating one card's height and checking cloud changes dropped from 27.63 ms to 3.13 ms, about 8.8 times faster.
+- Backups compress faster in large workspaces.
+- Large attachments now download and restore in parallel.
+- Interrupted uploads resume with less repeated transfer.
+- Incremental backups to WebDAV and S3-compatible storage are faster.
+- Hikabase sends fewer network requests for repeated chunks and uses less memory.
+- Fixed an issue that could save the old workspace again after a cloud restore.
+- Local cache integrity checks are stronger; damaged files are downloaded again automatically.
+- Improved upload failure handling, so an incomplete backup index is not created.
+
+</details>
+
 ## [v1.1.11](https://github.com/atlas-comstock/hikabase-public/releases/tag/v1.1.11) · 2027-01-01
 
 - 修复若干稳定性问题。
